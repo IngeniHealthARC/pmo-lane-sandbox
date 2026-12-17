@@ -8,7 +8,7 @@ Branches:
 
 ## Running tests
 
-Tests use Node's built-in test runner, so there are no dependencies to install. From the repository root run:
+Tests use Node's built-in test runner, so there are no dependencies to install. This requires Node 24 or later. From the repository root run:
 
 ```
 npm test
