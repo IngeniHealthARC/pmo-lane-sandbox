@@ -13,7 +13,7 @@ This repository is a throwaway sandbox. It is not deployed anywhere: there is no
 How a change is released (merged):
 1. A lane works one approved work row on its own branch, `lane/<app>-<row>`, started from `beta/pmo-lane-sandbox`.
 2. The runner commits the lane's changes, and an independent review checks them.
-3. The required check `ci` (defined in `.github/workflows/ci.yml`, listed in `.helix/required-checks.json`) must pass. It should run `npm test` (`node --test test/`).
+3. The required check `ci` (listed in `.helix/required-checks.json`, which points at `.github/workflows/ci.yml`) must pass. That workflow file is not in the repository yet (it needs the Workflows permission to add), so the check is not defined until it is added. It should run `npm test` (`node --test test/`).
 4. A named person approves the merge into `beta/pmo-lane-sandbox`. That merge is the only "release" in this repo.
 5. `main` is the untouched baseline and is never written by a lane.
 
