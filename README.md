@@ -23,7 +23,7 @@ This runs `node --test test/`. Run it before handing work back; all tests must p
 1. `main` is the baseline. A lane never writes to it.
 2. `beta/pmo-lane-sandbox` is the isolated Beta branch, made from `main`. Lanes start from it.
 3. Each work row is built on its own branch named `lane/<app>-<row>`. Lanes write only to these branches.
-4. The `ci` check (`.github/workflows/ci.yml`, which runs `npm test`) is listed in `.helix/required-checks.json` as required for a change.
+4. The `ci` check is listed in `.helix/required-checks.json` as required for a change. That file points at the workflow `.github/workflows/ci.yml`, which is not in this checkout yet (it is added by LANE-DEMO-1219E-1), so run `npm test` locally until it lands.
 
 ## Merge approval
 
