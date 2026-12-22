@@ -1,9 +1,9 @@
 name: ci
 on:
   pull_request:
-    branches: [pmo/integration, beta/pmo-lane-sandbox]
+    branches: [main, pmo/integration, beta/pmo-lane-sandbox]
   push:
-    branches: [pmo/integration, beta/pmo-lane-sandbox]
+    branches: [pmo/integration, beta/pmo-lane-sandbox, 'lane/**', 'claude/**']
 permissions:
   contents: read
 jobs:
