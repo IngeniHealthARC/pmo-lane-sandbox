@@ -1,1 +1,1 @@
-{"required_checks":[{"name":"ci","workflow":".github/workflows/ci.yml"}]}
+{"required_checks": [{"name": "pmo-qa-tests", "status": true}]}
